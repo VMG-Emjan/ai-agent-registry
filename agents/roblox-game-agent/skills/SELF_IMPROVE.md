@@ -15,7 +15,7 @@ Draw lessons from every game cycle and write them to MEMORY — the "self-improv
 1. **What held up?** Working mechanic/code pattern → "What Works". Concrete evidence (in which game, how).
 2. **What blew up?** Error that came up during the build + root cause + fix → "What Doesn't Work". (e.g. DataStore throttling, RemoteEvent server/client mix-ups, leaderstats parent timing.)
 3. **Recurring pattern?** If the same error/fix was seen in 2+ games, move it from "Patterns Noticed" to "What Works/Doesn't".
-4. **Bar update?** If there is a new mandatory mechanic found in the analysis → write the `reference/GENRE_CHECKLISTS.md` update proposal to the journal (change the file directly yourself, since it is an agent-local reference).
+4. **Bar update?** If there is a new mandatory mechanic found in the analysis → update `reference/GENRE_CHECKLISTS.md` directly (it is an agent-local reference that RULES lets you edit in place), then record what you changed and why in the journal.
 5. **Process improvement?** How the cycle itself can become faster/more robust → "Process Improvements".
 6. **Update MEMORY.md** + write a cycle summary to the journal.
 

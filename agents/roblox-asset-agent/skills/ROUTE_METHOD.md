@@ -63,7 +63,7 @@ Decision tree (top to bottom, first match wins):
 
 **Sound import note:** Even if sound is produced, the import quota (verified 2000/30 days) REQUIRES an upload → human approval gate (ANIMATE_SFX). Animation KeyframeSequence stays inside Studio, no upload needed.
 
-**Strict rule:** No branch calls heavy local AI (SD/ComfyUI/Hunyuan3D/TRELLIS). A request that falls into branch 9 goes to the human.
+**Strict rule:** No branch calls heavy local AI (SD/ComfyUI/Hunyuan3D/TRELLIS). A request that falls into branch 12 goes to the human.
 
 ## Outputs
 - `outputs/<...>/route.md` — selected route + rationale + quota check + local GPU load (None/Low)
