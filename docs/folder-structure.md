@@ -29,3 +29,7 @@ my-agents/
 │
 └── examples/              ← Example agent (podcast-agent)
 ```
+
+In this repository the `standard-agent` template ships `AGENT.md`, `HEARTBEAT.md`, `RULES.md` and `skills/`;
+`MEMORY.md`, `data/imports/`, `outputs/` and `scripts/` are created when an agent first needs them, and so is the root
+`outputs/` folder. `journal/entries/` ships empty: the author's own journal entries are not published.
