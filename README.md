@@ -105,7 +105,7 @@ they write to and read from the journal. Details: [The 4 Pillars](docs/the-4-pil
 
 - Agents are instructions, not programs: they run only inside an AI coding assistant such as Claude Code.
 - Several agents (video, Roblox, After Effects) expect local tools such as ffmpeg, Remotion or Roblox Studio that are not part of this repository.
-- `journal/` and `HEARTBEAT.md` of `standard-agent` are not in the repository; the folder tree in the docs shows the intended layout.
+- `journal/entries/` ships empty: the author's own journal entries are working notes and are not published.
 
 ## Documentation
 
